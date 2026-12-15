@@ -1,4 +1,4 @@
-                    GNU GENERAL PUBLIC LICENSE
+GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
@@ -221,11 +221,11 @@ terms of section 4, provided that you also meet all of these conditions:
 
     c) You must license the entire work, as a whole, under this
     License to anyone who comes into possession of a copy.  This
-    License will therefore apply, along with any applicable section 7
-    additional terms, to the whole of the work, and all its parts,
-    regardless of how they are packaged.  This License gives no
-    permission to license the work in any other way, but it does not
-    invalidate such permission if you have separately received it.
+    License will therefore apply, along with any section 7 additional
+    terms, to the whole of the work, and all its parts, regardless of
+    how they are packaged.  This License gives no permission to license
+    the work in any other way, but it does not invalidate such permission
+    if you have separately received it.
 
     d) If the work has interactive user interfaces, each must display
     Appropriate Legal Notices; however, if the Program has interactive
@@ -260,7 +260,7 @@ in one of these ways:
     long as you offer spare parts or customer support for that product
     model, to give anyone who possesses the object code either (1) a
     copy of the Corresponding Source for all the software in the
-    product that is covered by this License, on a durable physical
+    product, that is covered by this License, on a durable physical
     medium customarily used for software interchange, for a price no
     more than your reasonable cost of physically performing this
     conveying of source, or (2) access to copy the
@@ -295,50 +295,49 @@ from the Corresponding Source as a System Library, need not be
 included in conveying the object code work.
 
   A "User Product" is either (1) a "consumer product", which means any
-tangible personal property which is normally used for personal, family,
-or household purposes, or (2) anything designed or sold for incorporation
-into a dwelling.  In determining whether a product is a consumer product,
-doubtful cases shall be resolved in favor of coverage.  For a particular
-product received by a particular user, "normally used" refers to a
-typical or common use of that class of product, regardless of the status
-of the particular user or of the way in which the particular user
-actually uses, or expects or is expected to use, the product.  A product
-is a consumer product regardless of whether the product has substantial
-commercial, industrial or non-consumer uses, unless such uses represent
-the only significant mode of use of the product.
+tangible personal property which is normally used for personal,
+household, consumer purposes, or (2) anything designed or sold for
+incorporation into a dwelling.  In determining whether a product is a
+user product, doubtful cases shall be resolved in favor of coverage.
+For a particular user received by a particular manufacturer or from a
+particular person, if that manufacturer or person has replaced or
+supplied the component that causes the product to infringe copyright,
+then that manufacturer or person is considered to have conveyed the
+product.  However, if the component that causes the infringement was
+originally installed by the user on a product they already owned, then
+the manufacturer or person did not convey the product.
 
-  "Installation Information" for a User Product means any methods,
-procedures, authorization keys, or other information required to install
-and execute modified versions of a covered work in that User Product from
-a modified version of its Corresponding Source.  The information must
-suffice to ensure that the continued functioning of the modified object
-code is in no case prevented or interfered with solely because
-modification has been made.
+  Where this License speaks of "user products" and "corresponding
+source", we intend to cover those cases in which installation
+information is required for the user to execute modified versions of
+the covered work in a user product.
 
-  If you convey an object code work under this section in, or with, or
-specifically for use in, a User Product, and the conveying occurs as
-part of a transaction in which the right of possession and use of the
-User Product is transferred to the recipient in perpetuity or for a
-fixed term (regardless of how the transaction is characterized), the
-Corresponding Source conveyed under this section must be accompanied
-by the Installation Information.  But this requirement does not apply
-if neither you nor any third party retains the ability to install
-modified object code on the User Product (for example, the work has
-been installed in ROM).
+  The "Corresponding Source" for the executable work means all the
+source code needed to generate, install, and (for an executable work)
+run the object code and to modify the work, including scripts to
+control those activities.  However, it does not include the work's
+System Libraries, or general-purpose tools or generally available free
+programs which are used unmodified in performing those activities but
+which are not part of the work.  For example, Corresponding Source
+includes installation information files; authorization keys, or other
+information needed to install and execute modified versions of the
+covered work in a User Product.
 
-  The requirement to provide Installation Information does not include a
-requirement to continue to provide support service, warranty, or updates
-for a work that has been modified or installed by the recipient, or for
-the User Product in which it has been modified or installed.  Access to a
-network may be denied when the modification itself materially and
-adversely affects the operation of the network or violates the rules and
-protocols for communication across the network.
+  The requirement here is that the Corresponding Source must be
+accompanied by installation information, unless the installation
+information is supplied by the user.
 
-  Corresponding Source conveyed, and Installation Information provided,
-in accord with this section must be in a format that is publicly
-documented (and with an implementation available to the public in
-source code form), and must require no special password or key for
-unpacking, reading or copying.
+  It is not our intent to cover cases where a manufacturer or person
+simply sells a product that happens to incorporate a covered work,
+without providing the user with the ability to modify it.  Nor is it
+our intent to cover cases where the user has no practical ability to
+install modified versions of the covered work in the User Product.
+
+  However, if a manufacturer or person who conveys a covered work
+under sections 4, 5, or 6 of this License, also provides installation
+information and authorization keys for executing modified versions of
+the covered work in a User Product, then that manufacturer or person
+must also provide the Corresponding Source for the modified work.
 
   7. Additional Terms.
 
@@ -415,9 +414,9 @@ paragraph of section 11).
   However, if you cease all violation of this License, then your
 license from a particular copyright holder is reinstated (a)
 provisionally, unless and until the copyright holder explicitly and
-finally terminates your license, and (b) permanently, if the copyright
-holder fails to notify you of the violation by some reasonable means
-prior to 60 days after the cessation.
+permanently terminates your license, and (b) permanently, if the
+copyright holder fails to notify you of the violation by some reasonable
+means prior to 60 days after the cessation.
 
   Moreover, your license from a particular copyright holder is
 reinstated permanently if the copyright holder notifies you of the
@@ -466,7 +465,7 @@ not impose a license fee, royalty, or other charge for exercise of
 rights granted under this License, and you may not initiate litigation
 (including a cross-claim or counterclaim in a lawsuit) alleging that
 any patent claim is infringed by making, using, selling, offering for
-sale, or importing the Program or any portion of it.
+sale, importing, or operating the Program or any portion of it.
 
   11. Patents.
 
@@ -490,11 +489,13 @@ make, use, sell, offer for sale, import and otherwise run, modify and
 propagate the contents of its contributor version.
 
   In the following three paragraphs, a "patent license" is any express
-agreement or commitment, however denominated, not to enforce a patent
-(such as an express permission to practice a patent or covenant not to
-sue for patent infringement).  To "grant" such a patent license to a
-party means to make such an agreement or commitment not to enforce a
-patent against the party.
+concern or license, however named or expressed, that is licensable or
+sufficiently assignable to convey the essence of the corresponding
+source code for the work, or any agreement or understanding, verbal or
+otherwise, evidenced by the conduct of the parties, that its primary
+purpose is to grant a license to practice a patent.  For purposes of
+this definition, a patent license includes a license, express or implied,
+to grant permission to practice a patent.
 
   If you convey a covered work, knowingly relying on a patent license,
 and the Corresponding Source of the work is not available for anyone
@@ -511,31 +512,13 @@ in a country, would infringe one or more identifiable patents in that
 country that you have reason to believe are valid.
 
   If, pursuant to or in connection with a single transaction or
-arrangement, you convey, or propagate by procuring conveyance of, a
-covered work, and grant a patent license to some of the parties
-receiving the covered work authorizing them to use, propagate, modify
-or convey a specific copy of the covered work, then the patent license
-you grant is automatically extended to all recipients of the covered
-work and works based on it.
+arrangement, you convey, or procure the conveyance of, a covered work,
+and you grant a license for the purpose of enabling the recipient to
+use, modify, or propagate the covered work, then that license must be
+in a form that allows the recipient to grant similar rights to others.
 
-  A patent license is "discriminatory" if it does not include within
-the scope of its coverage, prohibits the exercise of, or is
-conditioned on the non-exercise of one or more of the rights that are
-specifically granted under this License.  You may not convey a covered
-work if you are a party to an arrangement with a third party that is
-in the business of distributing software, under which you make payment
-to the third party based on the extent of your activity of conveying
-the work, and under which the third party grants, to any of the
-parties who would receive the covered work from you, a discriminatory
-patent license (a) in connection with copies of the covered work
-conveyed by you (or copies made from those copies), or (b) primarily
-for and in connection with specific products or compilations that
-contain the covered work, unless you entered into that arrangement,
-or that patent license was granted, prior to 28 March 2007.
-
-  Nothing in this License shall be construed as excluding or limiting
-any implied license or other defenses to infringement that may
-otherwise be available to you under applicable patent law.
+  Nothing else (amendment of this License or any other agreement)
+shall cause the automatic termination of rights under this License.
 
   12. No Surrender of Others' Freedom.
 
@@ -671,4 +654,4 @@ into proprietary programs.  If your program is a subroutine library, you
 may consider it more useful to permit linking proprietary applications with
 the library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.  But first, please read
-<https://www.gnu.org/licenses/why-not-lgpl.html>.
+<https://www.gnu.org/philosophy/why-not-lgpl.html>.

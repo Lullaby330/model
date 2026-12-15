@@ -18,5 +18,27 @@ We use github to host code, to track issues and feature requests, as well as acc
 In short, when you submit code changes, your submissions are understood to be under the same [GNU General Public License v3.0](https://github.com/CodeXBotz/File-Sharing-Bot/blob/main/LICENSE) that covers the project. Feel free to contact the maintainers if that's a concern.
 
 ## Report bugs using Github's [issues](https://github.com/CodeXBotz/File-Sharing-Bot/issues)
-We use GitHub issues to track public bugs. Report a bug by [opening a new issue](https://github.com/CodeXBotz/File-Sharing-Bot/issues); it's that easy!
+We use GitHub issues to track public bugs. Report a security vulnerability by sending an email to [your-email@example.com].
 
+## Write bug reports with detail, background, and sample code
+
+**Great Bug Reports** tend to have:
+
+- A quick summary and/or background
+- Steps to reproduce
+  - Be specific!
+  - Give sample code if you can.
+- What you expected would happen
+- What actually happens
+- Notes (possibly including why you think this might be happening, or stuff you tried that didn't work)
+
+People *love* thorough bug reports. Not me.
+
+## Use a Consistent Coding Style
+
+* 4 spaces for indentation rather than tabs
+* You can try running `python -m autopep8` for style unification
+
+## License
+
+By contributing, you agree that your contributions will be licensed under its GNU General Public License v3.0.
