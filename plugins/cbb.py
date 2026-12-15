@@ -9,13 +9,16 @@ from pyrogram.types import Message, InlineKeyboardMarkup, InlineKeyboardButton, 
 async def cb_handler(client: Bot, query: CallbackQuery):
     data = query.data
     if data == "about":
+        about_text = (
+            f"○ Creator : This Person\n"
+            f"○ Language : Python3\n"
+            f"○ Library : Pyrogram asyncio {__version__}\n"
+            f"○ Source Code : Click here\n"
+            f"○ Channel : @CodeXBotz\n"
+            f"○ Support Group : @CodeXBotzSupport"
+        )
         await query.message.edit_text(
-            text = f"○ Creator : This Person
-○ Language : Python3
-○ Library : Pyrogram asyncio {__version__}
-○ Source Code : Click here
-○ Channel : @CodeXBotz
-○ Support Group : @CodeXBotzSupport",
+            text = about_text,
             disable_web_page_preview = True,
             reply_markup = InlineKeyboardMarkup(
                 [

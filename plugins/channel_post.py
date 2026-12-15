@@ -10,7 +10,7 @@ from config import DISABLE_CHANNEL_BUTTON
 from helper_func import encode
 from settings import settings # Import dynamic settings
 
-@Bot.on_message(filters.private & filters.user(settings.admins) & ~filters.command(['start','users','broadcast','batch','genlink','stats'])) # Use dynamic admins
+@Bot.on_message(filters.private & filters.user(list(settings.admins)) & ~filters.command(['start','users','broadcast','batch','genlink','stats'])) # Use dynamic admins
 async def channel_post(client: Client, message: Message):
     reply_text = await message.reply_text("Please Wait...!", quote = True)
     try:

@@ -6,7 +6,7 @@ from datetime import datetime
 from helper_func import get_readable_time
 from settings import settings # Import dynamic settings
 
-@Bot.on_message(filters.command('stats') & filters.user(settings.admins)) # Use dynamic admins
+@Bot.on_message(filters.command('stats') & filters.user(list(settings.admins))) # Use dynamic admins
 async def stats(bot: Bot, message: Message):
     now = datetime.now()
     delta = now - bot.uptime
